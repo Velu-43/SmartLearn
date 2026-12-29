@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&family=Kalam:wght@700&display=swap');
+
+body { background: #0f5c52 !important; font-family: Figtree, sans-serif !important; }
+#root > * { border-top: 8px solid #f6bd45 !important; border-radius: 18px; }
+.brand, h1 { color: #0f5c52 !important; }
+.form-control, .form-select { min-height: 48px; border-color: #cfd9d6; }
+.btn-success { background: #f6bd45 !important; border-color: #f6bd45 !important; color: #17263a !important; font-weight: 700; }
+a { color: #0f5c52 !important; }
+
+/* Login and register: an open class notebook */
+body:has(input[type="password"]) { background: #e8b04b !important; }
+
+#root > *:has(input[type="password"]) {
+  position: relative;
+  box-sizing: border-box;
+  width: min(940px, 94vw) !important;
+  max-width: 940px !important;
+  min-height: 540px;
+  margin: 7vh auto !important;
+  padding: 80px 56px 48px 500px !important;
+  border: 0 !important;
+  border-radius: 6px 22px 22px 6px !important;
+  background: repeating-linear-gradient(#fffdf8 0 35px, #dbe7ee 35px 36px) !important;
+  box-shadow: 14px 14px 0 #17263a;
+}
+
+/* green board on the left page */
+#root > *:has(input[type="password"])::before {
+  content: "Today's class\A\A Watch a lesson.\A Try the quiz.\A Take home your\A certificate.";
+  white-space: pre;
+  position: absolute;
+  inset: 24px auto 24px 24px;
+  width: 400px;
+  box-sizing: border-box;
+  padding: 56px 36px;
+  background: #174c43;
+  border: 12px solid #a9713d;
+  border-radius: 8px;
+  color: #f4f7ee;
+  font: 700 28px/1.8 Kalam, cursive;
+}
+
+/* red margin line */
+#root > *:has(input[type="password"])::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 466px;
+  width: 2px;
+  background: #e2574c;
+}
+
+#root > *:has(input[type="password"]) h1 {
+  font-family: Kalam, cursive;
+  color: #17263a !important;
+  margin-bottom: 28px;
+}
+
+#root > *:has(input[type="password"]) .form-control {
+  background: transparent;
+  border: 0;
+  border-bottom: 2px solid #17263a;
+  border-radius: 0;
+  padding-left: 2px;
+  margin-bottom: 20px !important;
+}
+
+#root > *:has(input[type="password"]) .form-control:focus {
+  box-shadow: none;
+  border-bottom-color: #e2574c;
+}
+
+#root > *:has(input[type="password"]) .btn-success {
+  min-height: 50px;
+  margin-bottom: 12px;
+  background: #17263a !important;
+  border-color: #17263a !important;
+  color: #fff !important;
+  box-shadow: 5px 5px 0 #f6bd45;
+}
+
+@media (max-width: 800px) {
+  #root > *:has(input[type="password"]) { padding: 40px 24px !important; min-height: 0; }
+  #root > *:has(input[type="password"])::before,
+  #root > *:has(input[type="password"])::after { display: none; }
+}
