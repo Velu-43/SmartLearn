@@ -1,0 +1,25 @@
+package com.smartlearn.entity;
+import jakarta.persistence.*;
+
+@Entity @Table(name = "users")
+public class User {
+    @Id @GeneratedValue(strategy = GenerationType.IDENTITY) private Long id;
+    private String name;
+    private String email;
+    private String password;
+    @ManyToOne(optional = false) @JoinColumn(name = "role_id") private Role role;
+    private boolean enabled = true;
+
+    protected User() {}
+    public User(String name, String email, String password, Role role) {
+        this.name = name; this.email = email; this.password = password; this.role = role;
+    }
+    public void setEnabled(boolean enabled) { this.enabled = enabled; }
+    public void setRole(Role role) { this.role = role; }
+    public Long getId() { return id; }
+    public String getName() { return name; }
+    public String getEmail() { return email; }
+    public String getPassword() { return password; }
+    public Role getRole() { return role; }
+    public boolean isEnabled() { return enabled; }
+}

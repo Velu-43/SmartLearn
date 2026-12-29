@@ -1,0 +1,7 @@
+body { background: #eef4f2; font-family: 'Segoe UI', system-ui, sans-serif; }
+.brand { color: #0f5c55; font-weight: 700; }
+.panel { max-width: 26rem; margin: 3rem auto; padding: 2rem; background: #fff; border-top: .4rem solid #0f5c55; }
+.panel.wide { max-width: 46rem; }
+.cert { border: .3rem double #0f5c55; background: #fff; }
+@media print { body * { visibility: hidden; } .cert, .cert * { visibility: visible; }
+  .cert { position: absolute; top: 0; left: 0; width: 100%; } }
