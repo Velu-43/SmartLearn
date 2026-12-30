@@ -1,4 +1,6 @@
 # 🎓 SmartLearn
+🔗 **Live Demo:** https://smart-learn-mauve.vercel.app
+> First load may take about a minute (free server).
 
 > **Learn. Practise. Get certified.**
 
